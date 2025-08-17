@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-fr="Nos Produits - Ste El EZDIHAR" data-en="Our Products - Ste El EZDIHAR">Nos Produits - Ste El EZDIHAR</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="products-page">
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">
+            <img src="Logo.jpg" alt="Ste EL EZDIHAR" class="loading-logo-image">
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="Logo.jpg" alt="Ste EL EZDIHAR" class="logo-image">
+            </div>
+            
+            <nav class="navigation">
+                <a href="index.html" class="nav-link" data-fr="Accueil" data-en="Home">Accueil</a>
+                <a href="products.html" class="nav-link active" data-fr="Nos Produits" data-en="Our Products">Nos Produits</a>
+                <a href="about.html" class="nav-link" data-fr="A propos de nous" data-en="About Us">A propos de nous</a>
+                <a href="contact.html" class="nav-link" data-fr="Contact" data-en="Contact">Contact</a>
+            </nav>
+            
+            <div class="language-dropdown">
+                <button class="language-btn">Languages ▼</button>
+                <div class="language-options">
+                    <button class="language-option active" data-lang="fr">Français</button>
+                    <button class="language-option" data-lang="en">English</button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu Drawer -->
+        <div class="mobile-menu-drawer" aria-hidden="true">
+            <div class="mobile-menu-backdrop"></div>
+            <div class="mobile-menu-content">
+                <div class="mobile-menu-header">
+                    <button class="mobile-menu-close" aria-label="Close mobile menu">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <nav class="mobile-navigation">
+                    <a href="index.html" class="mobile-nav-link" data-fr="Accueil" data-en="Home">Accueil</a>
+                    <a href="products.html" class="mobile-nav-link active" data-fr="Nos Produits" data-en="Our Products">Nos Produits</a>
+                    <a href="about.html" class="mobile-nav-link" data-fr="A propos de nous" data-en="About Us">A propos de nous</a>
+                    <a href="contact.html" class="mobile-nav-link" data-fr="Contact" data-en="Contact">Contact</a>
+                </nav>
+                <div class="mobile-language-section">
+                    <span class="mobile-language-label" data-fr="Langue" data-en="Language">Langue</span>
+                    <div class="mobile-language-buttons">
+                        <button class="mobile-lang-btn active" data-lang="fr">Français</button>
+                        <button class="mobile-lang-btn" data-lang="en">English</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Products Content Section -->
+    <main class="products-content">
+        <div class="container">
+            <!-- Products Header -->
+            <div class="products-header">
+                <h1 class="products-title" data-fr="Nos Produits" data-en="Our Products">Nos Produits</h1>
+                <p class="products-subtitle" data-fr="Découvrez notre gamme complète de produits de construction de haute qualité" data-en="Discover our complete range of high-quality construction products">Découvrez notre gamme complète de produits de construction de haute qualité</p>
+            </div>
+
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="filter-btn active" data-category="all" data-fr="Tous" data-en="All">Tous</button>
+                <button class="filter-btn" data-category="doors" data-fr="Portes" data-en="Doors">Portes</button>
+                <button class="filter-btn" data-category="windows" data-fr="Fenêtres" data-en="Windows">Fenêtres</button>
+                <button class="filter-btn" data-category="aluminum" data-fr="Aluminium" data-en="Aluminum">Aluminium</button>
+                <button class="filter-btn" data-category="steel" data-fr="Acier" data-en="Steel">Acier</button>
+                <button class="filter-btn" data-category="glass" data-fr="Verre" data-en="Glass">Verre</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid">
+                <!-- Doors Category -->
+                <div class="product-card" data-category="doors">
+                    <div class="product-image">
+                        <img src="placeholder-door.jpg" alt="Porte d'entrée moderne" class="product-img">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-fr="Voir détails" data-en="View details">Voir détails</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-fr="Porte d'entrée moderne" data-en="Modern entrance door">Porte d'entrée moderne</h3>
+                        <p class="product-description" data-fr="Porte d'entrée élégante avec finition premium" data-en="Elegant entrance door with premium finish">Porte d'entrée élégante avec finition premium</p>
+                        <div class="product-tags">
+                            <span class="tag" data-fr="Sécurisé" data-en="Secure">Sécurisé</span>
+                            <span class="tag" data-fr="Isolant" data-en="Insulated">Isolant</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="doors">
+                    <div class="product-image">
+                        <img src="placeholder-door2.jpg" alt="Porte intérieure" class="product-img">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-fr="Voir détails" data-en="View details">Voir détails</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-fr="Porte intérieure" data-en="Interior door">Porte intérieure</h3>
+                        <p class="product-description" data-fr="Porte intérieure design pour tous les espaces" data-en="Design interior door for all spaces">Porte intérieure design pour tous les espaces</p>
+                        <div class="product-tags">
+                            <span class="tag" data-fr="Design" data-en="Design">Design</span>
+                            <span class="tag" data-fr="Moderne" data-en="Modern">Moderne</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Windows Category -->
+                <div class="product-card" data-category="windows">
+                    <div class="product-image">
+                        <img src="placeholder-window.jpg" alt="Fenêtre PVC" class="product-img">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-fr="Voir détails" data-en="View details">Voir détails</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-fr="Fenêtre PVC" data-en="PVC Window">Fenêtre PVC</h3>
+                        <p class="product-description" data-fr="Fenêtre PVC haute performance avec double vitrage" data-en="High-performance PVC window with double glazing">Fenêtre PVC haute performance avec double vitrage</p>
+                        <div class="product-tags">
+                            <span class="tag" data-fr="Énergétique" data-en="Energy efficient">Énergétique</span>
+                            <span class="tag" data-fr="Double vitrage" data-en="Double glazing">Double vitrage</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="windows">
+                    <div class="product-image">
+                        <img src="placeholder-window2.jpg" alt="Fenêtre coulissante" class="product-img">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-fr="Voir détails" data-en="View details">Voir détails</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-fr="Fenêtre coulissante" data-en="Sliding window">Fenêtre coulissante</h3>
+                        <p class="product-description" data-fr="Fenêtre coulissante moderne et pratique" data-en="Modern and practical sliding window">Fenêtre coulissante moderne et pratique</p>
+                        <div class="product-tags">
+                            <span class="tag" data-fr="Coulissant" data-en="Sliding">Coulissant</span>
+                            <span class="tag" data-fr="Pratique" data-en="Practical">Pratique</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Aluminum Category -->
+                <div class="product-card" data-category="aluminum">
+                    <div class="product-image">
+                        <img src="placeholder-aluminum.jpg" alt="Profilé aluminium" class="product-img">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-fr="Voir détails" data-en="View details">Voir détails</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-fr="Profilé aluminium" data-en="Aluminum profile">Profilé aluminium</h3>
+                        <p class="product-description" data-fr="Profilés aluminium de qualité industrielle" data-en="Industrial quality aluminum profiles">Profilés aluminium de qualité industrielle</p>
+                        <div class="product-tags">
+                            <span class="tag" data-fr="Résistant" data-en="Durable">Résistant</span>
+                            <span class="tag" data-fr="Léger" data-en="Lightweight">Léger</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="aluminum">
+                    <div class="product-image">
+                        <img src="placeholder-aluminum2.jpg" alt="Système aluminium" class="product-img">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-fr="Voir détails" data-en="View details">Voir détails</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-fr="Système aluminium" data-en="Aluminum system">Système aluminium</h3>
+                        <p class="product-description" data-fr="Systèmes complets en aluminium pour construction" data-en="Complete aluminum systems for construction">Systèmes complets en aluminium pour construction</p>
+                        <div class="product-tags">
+                            <span class="tag" data-fr="Système" data-en="System">Système</span>
+                            <span class="tag" data-fr="Complet" data-en="Complete">Complet</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Steel Category -->
+                <div class="product-card" data-category="steel">
+                    <div class="product-image">
+                        <img src="placeholder-steel.jpg" alt="Structure acier" class="product-img">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-fr="Voir détails" data-en="View details">Voir détails</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-fr="Structure acier" data-en="Steel structure">Structure acier</h3>
+                        <p class="product-description" data-fr="Structures en acier pour construction industrielle" data-en="Steel structures for industrial construction">Structures en acier pour construction industrielle</p>
+                        <div class="product-tags">
+                            <span class="tag" data-fr="Industriel" data-en="Industrial">Industriel</span>
+                            <span class="tag" data-fr="Robuste" data-en="Robust">Robuste</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Glass Category -->
+                <div class="product-card" data-category="glass">
+                    <div class="product-image">
+                        <img src="placeholder-glass.jpg" alt="Vitrage spécialisé" class="product-img">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-fr="Voir détails" data-en="View details">Voir détails</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-fr="Vitrage spécialisé" data-en="Specialized glazing">Vitrage spécialisé</h3>
+                        <p class="product-description" data-fr="Vitrages spéciaux pour tous types d'applications" data-en="Special glazing for all types of applications">Vitrages spéciaux pour tous types d'applications</p>
+                        <div class="product-tags">
+                            <span class="tag" data-fr="Spécialisé" data-en="Specialized">Spécialisé</span>
+                            <span class="tag" data-fr="Sur mesure" data-en="Custom">Sur mesure</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-section">
+                <button class="load-more-btn" data-fr="Charger plus de produits" data-en="Load more products">
+                    <i class="fas fa-plus"></i>
+                    <span data-fr="Charger plus de produits" data-en="Load more products">Charger plus de produits</span>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="products.js"></script>
+</body>
+</html> 
